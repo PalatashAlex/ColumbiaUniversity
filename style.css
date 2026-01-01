@@ -1,7 +1,7 @@
 body {
 font-family: 'Segoe UI', sans-serif;
 background: #f4f4f4;
-color: #003865; /* текст синій */
+color: #000000; /* текст синій */
 margin: 0;
 }
 
@@ -109,4 +109,5 @@ transition: background 0.3s ease;
 
 a.button:hover {
 background-color: #003f7d;
+
 }
